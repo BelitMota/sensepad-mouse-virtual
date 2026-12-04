@@ -68,10 +68,10 @@ class ConnectionManager {
 
   // Essa é uma func de conexão para futuramente implementar o teclado virtual
 
-  void sendText(String text) {
-    if (!isConnected) return;
-    _client.sendText(text);
-  }
+  // void sendText(String text) {
+  //   if (!isConnected) return;
+  //   _client.sendText(text);
+  // }
 
   // Aqui desconecta
   void disconnect() {

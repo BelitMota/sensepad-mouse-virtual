@@ -1,7 +1,5 @@
-// Esse arquivo vai guardar as configurações da API + endereço do servidor.
+// Esse arquivo vai guardar o endereço da api no render
 
 class ApiConfig {
-  // Endereço base da API.
-  // Depois substituiremos pelo endereço real do Render.
   static const String baseUrl = 'https://sensepadapi.onrender.com';
 }

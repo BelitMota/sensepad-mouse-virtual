@@ -7,7 +7,7 @@ import pyautogui
 # Configurações do controle do mouse
 pyautogui.PAUSE = 0
 
-SENSITIVITY = 2.0
+SENSITIVITY = 1.5
 
 # Aqui é o movimento do cursor conforme o dedo se movimenta pela tela touch dentro do app
 # Ele pega as coordenadas x,y e multiplica pela sensibilidade estabelecida

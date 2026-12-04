@@ -1,6 +1,5 @@
 
 import 'package:flutter/material.dart';
-
 import '../models/pointer_event.dart';
 
 class TouchpadArea extends StatefulWidget {
